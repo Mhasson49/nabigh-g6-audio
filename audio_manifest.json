@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-12-23 23:50:57",
+  "bitrateKbps": 48,
+  "defaultStyle": "High energy, elongated vowels",
+  "totalReady": 5,
+  "lessons": {
+    "MAT_101": {
+      "lessonCode": "MAT_101",
+      "subjectId": "MAT_G6",
+      "template": "math_board",
+      "title": "مفهوم المجموعة والعنصر",
+      "audio": "audio/MAT_G6/MAT_101.mp3",
+      "board": "boards/MAT_G6/MAT_101_board.json",
+      "durationSec": 145.8,
+      "sizeKB": 854.7,
+      "model": "gemini-3.8-flash-tts",
+      "style": "High energy, elongated vowels",
+      "generatedAt": "2026-12-23 22:10"
+    },
+    "SCI_101": {
+      "lessonCode": "SCI_101",
+      "subjectId": "SCI_G6",
+      "template": "science_lab",
+      "title": "جهاز دوران الدم",
+      "audio": "audio/SCI_G6/SCI_101.mp3",
+      "board": "boards/SCI_G6/SCI_101_board.json",
+      "durationSec": 159.7,
+      "sizeKB": 936.1,
+      "model": "gemini-3.8-flash-tts",
+      "style": "High energy, elongated vowels",
+      "generatedAt": "2026-12-23 22:11"
+    },
+    "ENG_101": {
+      "lessonCode": "ENG_101",
+      "subjectId": "ENG_G6",
+      "template": "english_capsule",
+      "title": "Unit 1: Back to School — Lesson 1",
+      "audio": "audio/ENG_G6/ENG_101.mp3",
+      "board": "boards/ENG_G6/ENG_101_board.json",
+      "durationSec": 101.6,
+      "sizeKB": 595.8,
+      "model": "gemini-3.8-flash-tts",
+      "style": "High energy, elongated vowels",
+      "generatedAt": "2026-12-23 22:12"
+    },
+    "ISL_101_P1": {
+      "lessonCode": "ISL_101_P1",
+      "subjectId": "ISL_G6",
+      "template": "islamic_council",
+      "title": "الدرس الاول : علم التجويد (الجزء الأول)",
+      "audio": "audio/ISL_G6/ISL_101_P1.mp3",
+      "board": "boards/ISL_G6/ISL_101_P1_board.json",
+      "durationSec": 109.9,
+      "sizeKB": 644.3,
+      "model": "gemini-3.8-flash-tts",
+      "style": "High energy, elongated vowels",
+      "generatedAt": "2026-12-23 23:18"
+    },
+    "SCI_702": {
+      "lessonCode": "SCI_702",
+      "subjectId": "SCI_G6",
+      "template": "science_lab",
+      "title": "الدرس الثاني: انعكاس وانكسار الضوء",
+      "audio": "audio/SCI_G6/SCI_702.mp3",
+      "board": "boards/SCI_G6/SCI_702_board.json",
+      "durationSec": 181.2,
+      "sizeKB": 1062.7,
+      "model": "gemini-3.8-flash-tts",
+      "style": "High energy, elongated vowels",
+      "generatedAt": "2026-12-23 23:50"
+    }
+  }
+}

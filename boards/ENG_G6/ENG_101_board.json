@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "1.0",
+  "lessonCode": "ENG_101",
+  "subjectId": "ENG_G6",
+  "template": "english_capsule",
+  "title": "Unit 1: Back to School — Lesson 1",
+  "audioFile": "audio/ENG_G6/ENG_101.mp3",
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "1 • New Words (الكلمات الجديدة)",
+      "title": "استمع وردّد بصوت عالٍ",
+      "visual": {
+        "type": "vocab_cards",
+        "items": [
+          {
+            "en": "Geography",
+            "phonetic": "جيوجرافي",
+            "ar": "الجغرافيا"
+          },
+          {
+            "en": "History",
+            "phonetic": "هيستوري",
+            "ar": "التاريخ"
+          },
+          {
+            "en": "Science",
+            "phonetic": "ساينس",
+            "ar": "العلوم"
+          },
+          {
+            "en": "partner",
+            "phonetic": "بارتنر",
+            "ar": "زميل / شريك"
+          }
+        ]
+      },
+      "highlightNote": "ردّد كل كلمة في الوقفة القصيرة لتثبيت النطق السليم.",
+      "startSec": 0.0,
+      "endSec": 20.5
+    },
+    {
+      "id": "s2",
+      "badge": "2 • Listen, Read & Chant",
+      "title": "أنشودة العودة للمدرسة",
+      "visual": {
+        "type": "chant_lines",
+        "lines": [
+          {
+            "en": "Welcome back from holiday.",
+            "ar": "أهلاً بعودتكم من الإجازة."
+          },
+          {
+            "en": "Welcome back to school today.",
+            "ar": "أهلاً بعودتكم للمدرسة اليوم."
+          },
+          {
+            "en": "It was nice with your family, with your mum and dad.",
+            "ar": "كان الوقت لطيفاً مع أسرتك، مع أمك وأبيك."
+          },
+          {
+            "en": "But you're with your friends, so don't be sad.",
+            "ar": "لكنك مع أصدقائك، فلا تحزن."
+          },
+          {
+            "en": "There's Science and Maths. Lots of subjects are new.",
+            "ar": "هناك العلوم والرياضيات، ومواد كثيرة جديدة."
+          },
+          {
+            "en": "There's Geography and History and English, too.",
+            "ar": "وهناك الجغرافيا والتاريخ والإنجليزية أيضاً."
+          },
+          {
+            "en": "Smile! Be happy! Be happy you are here,",
+            "ar": "ابتسم! كن سعيداً بوجودك هنا،"
+          },
+          {
+            "en": "to learn lots of new things in school this year.",
+            "ar": "لتتعلم أشياء جديدة كثيرة في المدرسة هذا العام."
+          }
+        ]
+      },
+      "highlightNote": "تابع السطر المضيء بعينك وأنت تستمع للنطق.",
+      "startSec": 20.5,
+      "endSec": 54.2
+    },
+    {
+      "id": "s3",
+      "badge": "3 • Timetable Q&A",
+      "title": "السؤال عن الوقت والأيام في الجدول",
+      "visual": {
+        "type": "qa_pairs",
+        "items": [
+          {
+            "q": "When is Science on Sunday?",
+            "a": "It's at half past nine. (09:30)",
+            "note": "للسؤال عن الوقت نستخدم When + at قبل الساعة"
+          },
+          {
+            "q": "What days have we got History?",
+            "a": "We've got History on Monday and Tuesday.",
+            "note": "قبل أيام الأسبوع نستخدم حرف الجر on"
+          }
+        ]
+      },
+      "highlightNote": "تذكّر: at قبل الساعة (at 09:30) و on قبل الأيام (on Sunday).",
+      "startSec": 54.2,
+      "endSec": 80.2
+    },
+    {
+      "id": "s4",
+      "badge": "4 • Grammar Rule (قاعدة الامتحان)",
+      "title": "لا نضع (the) قبل أسماء المواد الدراسية!",
+      "visual": {
+        "type": "comparison",
+        "leftTitle": "✅ Correct (صحيح)",
+        "leftItems": [
+          "I like Science.",
+          "We've got History on Monday.",
+          "Maths is fun."
+        ],
+        "rightTitle": "❌ Wrong (خطأ شائع)",
+        "rightItems": [
+          "I like the Science.",
+          "We've got the History on Monday.",
+          "A Maths is fun."
+        ]
+      },
+      "highlightNote": "قاعدة Book Map: No article before school subjects.",
+      "startSec": 80.2,
+      "endSec": 101.6
+    }
+  ],
+  "selfCheck": {
+    "q": "Choose the correct sentence:",
+    "options": [
+      "We have got the Science on Sunday.",
+      "We have got Science on Sunday.",
+      "We have got Science at Sunday."
+    ],
+    "correctIdx": 1,
+    "reason": "لا نضع (the) قبل اسم المادة الدراسية Science، ونستخدم (on) قبل يوم الأسبوع Sunday."
+  },
+  "durationSec": 101.6,
+  "timingStatus": "auto_aligned_by_turn_words"
+}
