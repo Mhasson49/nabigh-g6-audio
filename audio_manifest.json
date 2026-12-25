@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-25 20:25:03",
+  "updatedAt": "2026-12-25 21:31:50",
   "bitrateKbps": 48,
   "defaultStyle": "High energy, elongated vowels",
   "totalReady": 115,
@@ -402,11 +402,11 @@
       "title": "الدرس الأول: بيئات السودان المختلفة",
       "audio": "audio/GEO_G6/GEO_101.mp3",
       "board": "boards/GEO_G6/GEO_101_board.json",
-      "durationSec": 82.4,
-      "sizeKB": 483.3,
+      "durationSec": 83.7,
+      "sizeKB": 490.9,
       "model": "gemini-3.8-flash-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 21:55"
+      "generatedAt": "2026-12-25 20:54"
     },
     "GEO_102": {
       "lessonCode": "GEO_102",
@@ -441,11 +441,11 @@
       "title": "الدرس الثالث: موقع السودان وتنوعه (الجزء الثاني)",
       "audio": "audio/GEO_G6/GEO_103_P2.mp3",
       "board": "boards/GEO_G6/GEO_103_P2_board.json",
-      "durationSec": 170.3,
-      "sizeKB": 998.2,
-      "model": "gemini-3.8-flash-tts",
+      "durationSec": 185.0,
+      "sizeKB": 1084.7,
+      "model": "gemini-3.1-flash-tts-preview",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 22:42"
+      "generatedAt": "2026-12-25 20:57"
     },
     "GEO_204_P1": {
       "lessonCode": "GEO_204_P1",
@@ -467,11 +467,11 @@
       "title": "الدرس الرابع: الزراعة (الجزء الثاني)",
       "audio": "audio/GEO_G6/GEO_204_P2.mp3",
       "board": "boards/GEO_G6/GEO_204_P2_board.json",
-      "durationSec": 181.8,
-      "sizeKB": 1066.0,
-      "model": "gemini-3.8-flash-tts",
+      "durationSec": 162.0,
+      "sizeKB": 949.9,
+      "model": "gemini-2.5-flash-preview-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 22:45"
+      "generatedAt": "2026-12-25 21:07"
     },
     "GEO_205": {
       "lessonCode": "GEO_205",
@@ -480,11 +480,11 @@
       "title": "الدرس الخامس: الصناعة",
       "audio": "audio/GEO_G6/GEO_205.mp3",
       "board": "boards/GEO_G6/GEO_205_board.json",
-      "durationSec": 148.6,
-      "sizeKB": 871.0,
-      "model": "gemini-3.8-flash-tts",
+      "durationSec": 141.1,
+      "sizeKB": 827.2,
+      "model": "gemini-2.5-flash-preview-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 22:46"
+      "generatedAt": "2026-12-25 21:24"
     },
     "GEO_206_P1": {
       "lessonCode": "GEO_206_P1",
@@ -506,11 +506,11 @@
       "title": "الدرس السادس: الرعي (الجزء الثاني)",
       "audio": "audio/GEO_G6/GEO_206_P2.mp3",
       "board": "boards/GEO_G6/GEO_206_P2_board.json",
-      "durationSec": 137.9,
-      "sizeKB": 808.7,
-      "model": "gemini-3.8-flash-tts",
+      "durationSec": 125.9,
+      "sizeKB": 738.5,
+      "model": "gemini-2.5-flash-preview-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 22:50"
+      "generatedAt": "2026-12-25 21:28"
     },
     "GEO_207": {
       "lessonCode": "GEO_207",
@@ -519,11 +519,11 @@
       "title": "الدرس السابع: التعدين",
       "audio": "audio/GEO_G6/GEO_207.mp3",
       "board": "boards/GEO_G6/GEO_207_board.json",
-      "durationSec": 141.7,
-      "sizeKB": 830.8,
-      "model": "gemini-3.8-flash-tts",
+      "durationSec": 146.2,
+      "sizeKB": 857.3,
+      "model": "gemini-2.5-flash-preview-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 22:51"
+      "generatedAt": "2026-12-25 21:31"
     },
     "GEO_308": {
       "lessonCode": "GEO_308",
