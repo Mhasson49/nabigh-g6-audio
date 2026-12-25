@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "1.1",
+  "lessonCode": "ICT_403",
+  "subjectId": "ICT_G6",
+  "template": "ict_capsule",
+  "title": "الدرس الثالث : لغات البرمجة",
+  "audioFile": "audio/ICT_G6/ICT_403.mp3",
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "1 • مفهوم البرمجة",
+      "title": "تعريف لغات البرمجة",
+      "reveal": "progressive",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "برامج تساعد المبرمج في كتابة أوامر للكمبيوتر",
+          "طريقة تفكير لحل المشكلات وأداء الأعمال",
+          "مجموعة أوامر تكتب بقواعد معينة"
+        ]
+      },
+      "highlightNote": "البرمجة هي أداة تفكير وتنفيذ للمهام عبر الكمبيوتر.",
+      "startSec": 0.0,
+      "endSec": 17.5
+    },
+    {
+      "id": "s2",
+      "badge": "2 • أشهر اللغات",
+      "title": "أيقونات لغات البرمجة",
+      "reveal": "progressive",
+      "visual": {
+        "type": "chips_grid",
+        "items": [
+          {
+            "icon": "💻",
+            "label": "Pascal",
+            "sub": "لغة برمجة"
+          },
+          {
+            "icon": "⚡",
+            "label": "JavaScript (JS)",
+            "sub": "أيقونة مشهورة"
+          },
+          {
+            "icon": "🌐",
+            "label": "php",
+            "sub": "لغة متقدمة"
+          },
+          {
+            "icon": "☕",
+            "label": "Java",
+            "sub": "عالية المستوى"
+          },
+          {
+            "icon": "⚙️",
+            "label": "++C",
+            "sub": "لغة حاسوبية"
+          }
+        ]
+      },
+      "highlightNote": "احفظ أسماء لغات البرمجة الشهيرة جيداً.",
+      "startSec": 17.5,
+      "endSec": 32.1
+    },
+    {
+      "id": "s3",
+      "badge": "3 • المستويات",
+      "title": "تصنيف لغات البرمجة",
+      "reveal": "progressive",
+      "visual": {
+        "type": "comparison",
+        "leftTitle": "عالية المستوى",
+        "leftItems": [
+          "قريبة من لغة الإنسان",
+          "مثل C# و Java"
+        ],
+        "rightTitle": "منخفضة المستوى",
+        "rightItems": [
+          "قريبة من لغة الكمبيوتر",
+          "مثل لغة التجميع Assembly"
+        ]
+      },
+      "highlightNote": "التقسيم يعتمد على مدى قرب اللغة من فهم الإنسان أو الآلة.",
+      "startSec": 32.1,
+      "endSec": 48.7
+    },
+    {
+      "id": "s4",
+      "badge": "4 • التحويل التنفيذي",
+      "title": "برامج خاصة",
+      "reveal": "progressive",
+      "visual": {
+        "type": "process_steps",
+        "steps": [
+          {
+            "step": "1",
+            "title": "كتابة الأوامر",
+            "desc": "استخدام لغات البرمجة المختلفة"
+          },
+          {
+            "step": "2",
+            "title": "البرامج الخاصة",
+            "desc": "تساعد في تحويل لغة الآلة"
+          },
+          {
+            "step": "3",
+            "title": "تنفيذ المهام",
+            "desc": "مخاطبة الكمبيوتر وإصدار الأوامر"
+          }
+        ]
+      },
+      "highlightNote": "تستخدم برامج خاصة لتحويل الأوامر وتنفيذها.",
+      "startSec": 48.7,
+      "endSec": 67.7
+    }
+  ],
+  "selfCheck": {
+    "q": "من أمثلة لغات البرمجة عالية المستوى القريبة من لغة الإنسان:",
+    "options": [
+      "لغة التجميع Assembly",
+      "لغة Java",
+      "لغة الآلة الصرفة"
+    ],
+    "correctIdx": 1,
+    "reason": "لغة Java تعتبر من لغات البرمجة عالية المستوى القريبة من لغة الإنسان."
+  },
+  "durationSec": 67.7,
+  "timingStatus": "auto_aligned_by_turn_words"
+}

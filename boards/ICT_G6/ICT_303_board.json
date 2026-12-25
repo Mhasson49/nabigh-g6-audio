@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.1",
+  "lessonCode": "ICT_303",
+  "subjectId": "ICT_G6",
+  "template": "ict_capsule",
+  "title": "الدرس الثالث: إضافة الحركات والتأثيرات",
+  "audioFile": "audio/ICT_G6/ICT_303.mp3",
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "1 • تغيير التصميم",
+      "title": "تغيير شكل التصميم Design",
+      "reveal": "progressive",
+      "visual": {
+        "type": "process_steps",
+        "steps": [
+          {
+            "step": "1",
+            "title": "القائمة الرئيسية",
+            "desc": "اختر Design لتظهر لك أشكال متعددة."
+          },
+          {
+            "step": "2",
+            "title": "معاينة حية",
+            "desc": "مرر الماوس فوق الأشكال لتظهر تلقائياً في مساحة العمل."
+          }
+        ]
+      },
+      "highlightNote": "اختر التصميم المناسب عبر المعاينة الحية.",
+      "startSec": 0.0,
+      "endSec": 37.5
+    },
+    {
+      "id": "s2",
+      "badge": "2 • الحركات والتنقل",
+      "title": "إضافة الحركات التفصيلية Transitions",
+      "reveal": "progressive",
+      "visual": {
+        "type": "comparison",
+        "leftTitle": "الخطوات الأساسية",
+        "leftItems": [
+          "اختر Transitions من الشاشة الرئيسية",
+          "انقر بالماوس لتجربة الأنماط",
+          "يتم عرض الحركة فوراً في الشريحة"
+        ],
+        "rightTitle": "نماذج الحركة",
+        "rightItems": [
+          "Glitter: تأثير البريق",
+          "Curtains: تأثير الستارة"
+        ]
+      },
+      "highlightNote": "استخدم قائمة Transitions لإضافة حركات جذابة.",
+      "startSec": 37.5,
+      "endSec": 56.2
+    },
+    {
+      "id": "s3",
+      "badge": "3 • العرض النهائي",
+      "title": "عرض الشريحة Slide Show",
+      "reveal": "progressive",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "النقر على أيقونة Slide Show أسفل يمين الشاشة",
+          "بدء العرض التقديمي بملء الشاشة",
+          "شرح المحتوى أمام الزملاء في الفصل"
+        ]
+      },
+      "highlightNote": "استخدم Slide Show لعرض عملك بملء الشاشة.",
+      "startSec": 56.2,
+      "endSec": 75.4
+    }
+  ],
+  "selfCheck": {
+    "q": "ما هي الأيقونة التي تستخدمها لبدء العرض التقديمي بملء الشاشة في أسفل يمين الشاشة؟",
+    "options": [
+      "Design",
+      "Slide Show",
+      "Transitions"
+    ],
+    "correctIdx": 1,
+    "reason": "تستخدم أيقونة Slide Show الموجودة أسفل يمين الشاشة لبدء العرض التقديمي بملء الشاشة."
+  },
+  "durationSec": 75.4,
+  "timingStatus": "auto_aligned_by_turn_words"
+}

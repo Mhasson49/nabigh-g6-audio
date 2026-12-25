@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "1.1",
+  "lessonCode": "ICT_301",
+  "subjectId": "ICT_G6",
+  "template": "ict_capsule",
+  "title": "الدرس الأول: ما هو برنامج Power Point؟",
+  "audioFile": "audio/ICT_G6/ICT_301.mp3",
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "1 • تعريف واستخدامات",
+      "title": "ما هو برنامج Power Point؟",
+      "reveal": "progressive",
+      "visual": {
+        "type": "chips_grid",
+        "items": [
+          {
+            "icon": "💻",
+            "label": "عرض إلكتروني",
+            "sub": "نظام شرائح Slides"
+          },
+          {
+            "icon": "📚",
+            "label": "شرح الدروس",
+            "sub": "وتقديم المنتجات"
+          },
+          {
+            "icon": "📊",
+            "label": "رسوم بيانية",
+            "sub": "وعرض شرائح صور"
+          }
+        ]
+      },
+      "highlightNote": "الباوربوينت برنامج تطبيقي لمشاركة الأفكار عبر نصوص وصور وفيديوهات.",
+      "startSec": 0.0,
+      "endSec": 48.5
+    },
+    {
+      "id": "s2",
+      "badge": "2 • واجهة البرنامج",
+      "title": "كيف تبدأ عرضاً بسيطاً؟",
+      "reveal": "progressive",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "تثبيت البرنامج في شريط المهام Taskbar بأيقونة حرف P الحمراء",
+          "اختيار عرض خالي Blank Presentation",
+          "استخدام شريط الأوامر ومساحة العمل"
+        ]
+      },
+      "highlightNote": "تبدأ العمل باختيار Blank Presentation ثم التعامل مع شريط الأوامر.",
+      "startSec": 48.5,
+      "endSec": 75.4
+    },
+    {
+      "id": "s3",
+      "badge": "3 • الشرائح والقوائم",
+      "title": "مكونات الشريحة الأولى والقوائم",
+      "reveal": "progressive",
+      "visual": {
+        "type": "process_steps",
+        "steps": [
+          {
+            "step": "1",
+            "title": "إضافة العنوان",
+            "desc": "مربع Click to add title ومربع Click to add subtitle"
+          },
+          {
+            "step": "2",
+            "title": "القوائم المهمة",
+            "desc": "قائمة Insert للصور، Design للتصميم، وTransitions للحركة"
+          }
+        ]
+      },
+      "highlightNote": "تقع منطقة الشرائح أقصى اليسار وتضم الشريحة الأولى للعنوان.",
+      "startSec": 75.4,
+      "endSec": 105.5
+    }
+  ],
+  "selfCheck": {
+    "q": "ما هو الخيار الذي تفتحه عند بدء تصميم عرض جديد في برنامج Power Point؟",
+    "options": [
+      "عرض خالي Blank Presentation",
+      "قائمة الطباعة فقط",
+      "حفظ الملف فوراً"
+    ],
+    "correctIdx": 0,
+    "reason": "عند فتح برنامج Power Point تختار Blank Presentation (عرض خالي) للبدء في تصميم الشريحة الأولى."
+  },
+  "durationSec": 105.5,
+  "timingStatus": "auto_aligned_by_turn_words"
+}
