@@ -21,7 +21,7 @@
       },
       "highlightNote": "أي نظام معلومات إلكتروني يتكون من هذه العناصر الثلاثة",
       "startSec": 0.0,
-      "endSec": 23.0
+      "endSec": 23.9
     },
     {
       "id": "s2",
@@ -37,8 +37,8 @@
         ]
       },
       "highlightNote": "أمن المعلومات يحمي بياناتك من الاستيلاء والعبث",
-      "startSec": 23.0,
-      "endSec": 44.1
+      "startSec": 23.9,
+      "endSec": 45.8
     },
     {
       "id": "s3",
@@ -54,8 +54,8 @@
         ]
       },
       "highlightNote": "الفيروسات تعد من أكثر مهددات أمن المعلومات خطورة",
-      "startSec": 44.1,
-      "endSec": 66.2
+      "startSec": 45.8,
+      "endSec": 68.7
     },
     {
       "id": "s4",
@@ -71,8 +71,8 @@
         ]
       },
       "highlightNote": "القرصنة الكاملة تعني التحكم الكامل بجهاز الضحية",
-      "startSec": 66.2,
-      "endSec": 87.9
+      "startSec": 68.7,
+      "endSec": 91.1
     }
   ],
   "selfCheck": {
@@ -85,6 +85,6 @@
     "correctIdx": 1,
     "reason": "الفيروسات هي برامج صغيرة مكتوبة بلغة الكمبيوتر تصل إلى البيانات وتعبث بها."
   },
-  "durationSec": 87.9,
+  "durationSec": 91.1,
   "timingStatus": "auto_aligned_by_turn_words"
 }

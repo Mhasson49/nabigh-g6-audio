@@ -28,7 +28,7 @@
       },
       "highlightNote": "اختر التصميم المناسب عبر المعاينة الحية.",
       "startSec": 0.0,
-      "endSec": 37.5
+      "endSec": 41.6
     },
     {
       "id": "s2",
@@ -50,8 +50,8 @@
         ]
       },
       "highlightNote": "استخدم قائمة Transitions لإضافة حركات جذابة.",
-      "startSec": 37.5,
-      "endSec": 56.2
+      "startSec": 41.6,
+      "endSec": 62.4
     },
     {
       "id": "s3",
@@ -67,8 +67,8 @@
         ]
       },
       "highlightNote": "استخدم Slide Show لعرض عملك بملء الشاشة.",
-      "startSec": 56.2,
-      "endSec": 75.4
+      "startSec": 62.4,
+      "endSec": 83.7
     }
   ],
   "selfCheck": {
@@ -81,6 +81,6 @@
     "correctIdx": 1,
     "reason": "تستخدم أيقونة Slide Show الموجودة أسفل يمين الشاشة لبدء العرض التقديمي بملء الشاشة."
   },
-  "durationSec": 75.4,
+  "durationSec": 83.7,
   "timingStatus": "auto_aligned_by_turn_words"
 }

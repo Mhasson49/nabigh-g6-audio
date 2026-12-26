@@ -20,7 +20,7 @@
       },
       "highlightNote": "الأمان يبدأ بحفظ الجهاز وكلمة السر القوية.",
       "startSec": 0.0,
-      "endSec": 22.5
+      "endSec": 24.2
     },
     {
       "id": "s2",
@@ -43,8 +43,8 @@
         ]
       },
       "highlightNote": "الحائط الناري حارس أمين يمنع دخول البرامج الضارة.",
-      "startSec": 22.5,
-      "endSec": 43.6
+      "startSec": 24.2,
+      "endSec": 46.8
     },
     {
       "id": "s3",
@@ -72,8 +72,8 @@
         ]
       },
       "highlightNote": "التشفير يحول البيانات لشكل صعب قراءته إلا بالمفتاح.",
-      "startSec": 43.6,
-      "endSec": 75.7
+      "startSec": 46.8,
+      "endSec": 81.3
     }
   ],
   "selfCheck": {
@@ -86,6 +86,6 @@
     "correctIdx": 1,
     "reason": "برامج الحائط الناري Firewall تعمل كحاجز مرور لمراجعة الاتصالات ومنع الفيروسات والبرامج الضارة."
   },
-  "durationSec": 75.7,
+  "durationSec": 81.3,
   "timingStatus": "auto_aligned_by_turn_words"
 }
