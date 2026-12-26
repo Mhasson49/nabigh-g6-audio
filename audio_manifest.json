@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-26 22:11:40",
+  "updatedAt": "2026-12-26 22:36:19",
   "bitrateKbps": 48,
   "defaultStyle": "High energy, elongated vowels",
   "totalReady": 115,
@@ -142,11 +142,11 @@
       "title": "الدرس الأول: النباتات الزهرية",
       "audio": "audio/SCI_G6/SCI_201.mp3",
       "board": "boards/SCI_G6/SCI_201_board.json",
-      "durationSec": 197.3,
-      "sizeKB": 1156.9,
-      "model": "gemini-3.8-flash-lite-tts",
+      "durationSec": 198.1,
+      "sizeKB": 1161.5,
+      "model": "gemini-3.8-flash-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 02:22"
+      "generatedAt": "2026-12-26 22:16"
     },
     "SCI_202": {
       "lessonCode": "SCI_202",
@@ -194,50 +194,50 @@
       "title": "الدرس الثاني: التكاثر في البرمائيات",
       "audio": "audio/SCI_G6/SCI_302.mp3",
       "board": "boards/SCI_G6/SCI_302_board.json",
-      "durationSec": 96.1,
-      "sizeKB": 563.7,
-      "model": "gemini-3.8-flash-lite-tts",
+      "durationSec": 99.5,
+      "sizeKB": 583.7,
+      "model": "gemini-3.8-flash-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 02:25"
+      "generatedAt": "2026-12-26 22:17"
     },
     "SCI_303": {
       "lessonCode": "SCI_303",
       "subjectId": "SCI_G6",
       "template": "science_lab",
-      "title": "الدرس الثالث التكاثر في الزواحف :الزواحف حيوانات فقارية",
+      "title": "الدرس الثالث: التكاثر في الزواحف",
       "audio": "audio/SCI_G6/SCI_303.mp3",
       "board": "boards/SCI_G6/SCI_303_board.json",
-      "durationSec": 113.1,
-      "sizeKB": 663.1,
-      "model": "gemini-3.8-flash-lite-tts",
+      "durationSec": 124.2,
+      "sizeKB": 728.5,
+      "model": "gemini-3.8-flash-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 02:26"
+      "generatedAt": "2026-12-26 22:18"
     },
     "SCI_304": {
       "lessonCode": "SCI_304",
       "subjectId": "SCI_G6",
       "template": "science_lab",
-      "title": "الدرس الرابع التكاثر في الطيور: الطيور حيوانات فقارية",
+      "title": "الدرس الرابع: التكاثر في الطيور",
       "audio": "audio/SCI_G6/SCI_304.mp3",
       "board": "boards/SCI_G6/SCI_304_board.json",
-      "durationSec": 102.7,
-      "sizeKB": 602.4,
-      "model": "gemini-3.8-flash-lite-tts",
+      "durationSec": 104.6,
+      "sizeKB": 613.4,
+      "model": "gemini-3.8-flash-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 02:26"
+      "generatedAt": "2026-12-26 22:21"
     },
     "SCI_305": {
       "lessonCode": "SCI_305",
       "subjectId": "SCI_G6",
       "template": "science_lab",
-      "title": "الدرس الخامس التكاثر في الحشرات",
+      "title": "الدرس الخامس: التكاثر في الحشرات",
       "audio": "audio/SCI_G6/SCI_305.mp3",
       "board": "boards/SCI_G6/SCI_305_board.json",
-      "durationSec": 170.1,
-      "sizeKB": 997.3,
-      "model": "gemini-3.8-flash-lite-tts",
+      "durationSec": 182.7,
+      "sizeKB": 1071.1,
+      "model": "gemini-3.8-flash-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 02:27"
+      "generatedAt": "2026-12-26 22:22"
     },
     "SCI_402": {
       "lessonCode": "SCI_402",
@@ -269,14 +269,14 @@
       "lessonCode": "SCI_502",
       "subjectId": "SCI_G6",
       "template": "science_lab",
-      "title": "الدرس الثاني التغيرات الكيميائية",
+      "title": "الدرس الثاني: التغيرات الكيميائية",
       "audio": "audio/SCI_G6/SCI_502.mp3",
       "board": "boards/SCI_G6/SCI_502_board.json",
-      "durationSec": 138.0,
-      "sizeKB": 809.0,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationSec": 127.2,
+      "sizeKB": 746.2,
+      "model": "gemini-3.8-flash-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 02:30"
+      "generatedAt": "2026-12-26 22:24"
     },
     "SCI_601": {
       "lessonCode": "SCI_601",
@@ -285,24 +285,24 @@
       "title": "الدرس الأول: الذوبان",
       "audio": "audio/SCI_G6/SCI_601.mp3",
       "board": "boards/SCI_G6/SCI_601_board.json",
-      "durationSec": 146.0,
-      "sizeKB": 856.1,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationSec": 126.2,
+      "sizeKB": 739.9,
+      "model": "gemini-3.8-flash-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 02:31"
+      "generatedAt": "2026-12-26 22:25"
     },
     "SCI_602": {
       "lessonCode": "SCI_602",
       "subjectId": "SCI_G6",
       "template": "science_lab",
-      "title": "الدرس الثاني :المخلوط",
+      "title": "الدرس الثاني: المخلوط",
       "audio": "audio/SCI_G6/SCI_602.mp3",
       "board": "boards/SCI_G6/SCI_602_board.json",
-      "durationSec": 118.1,
-      "sizeKB": 692.7,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationSec": 106.1,
+      "sizeKB": 622.1,
+      "model": "gemini-3.8-flash-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 02:32"
+      "generatedAt": "2026-12-26 22:27"
     },
     "SCI_603": {
       "lessonCode": "SCI_603",
@@ -311,24 +311,24 @@
       "title": "الدرس الثالث: المحلول",
       "audio": "audio/SCI_G6/SCI_603.mp3",
       "board": "boards/SCI_G6/SCI_603_board.json",
-      "durationSec": 149.6,
-      "sizeKB": 877.2,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationSec": 124.7,
+      "sizeKB": 731.2,
+      "model": "gemini-3.8-flash-lite-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 02:33"
+      "generatedAt": "2026-12-26 22:29"
     },
     "SCI_701": {
       "lessonCode": "SCI_701",
       "subjectId": "SCI_G6",
       "template": "science_lab",
-      "title": "الدرس الأول: طبيعة وانتشار الضوء. تمهيد",
+      "title": "الدرس الأول: طبيعة وانتشار الضوء",
       "audio": "audio/SCI_G6/SCI_701.mp3",
       "board": "boards/SCI_G6/SCI_701_board.json",
-      "durationSec": 118.7,
-      "sizeKB": 695.9,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationSec": 104.7,
+      "sizeKB": 614.2,
+      "model": "gemini-3.8-flash-lite-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 02:34"
+      "generatedAt": "2026-12-26 22:30"
     },
     "SCI_703": {
       "lessonCode": "SCI_703",
@@ -337,11 +337,11 @@
       "title": "الدرس الثالث: تحليل الضوء",
       "audio": "audio/SCI_G6/SCI_703.mp3",
       "board": "boards/SCI_G6/SCI_703_board.json",
-      "durationSec": 154.0,
-      "sizeKB": 902.6,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationSec": 137.7,
+      "sizeKB": 807.3,
+      "model": "gemini-3.8-flash-lite-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 02:35"
+      "generatedAt": "2026-12-26 22:32"
     },
     "SCI_704": {
       "lessonCode": "SCI_704",
@@ -350,11 +350,11 @@
       "title": "الدرس الرابع: رؤية الأجسام الملونة",
       "audio": "audio/SCI_G6/SCI_704.mp3",
       "board": "boards/SCI_G6/SCI_704_board.json",
-      "durationSec": 125.0,
-      "sizeKB": 732.7,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationSec": 117.8,
+      "sizeKB": 690.8,
+      "model": "gemini-3.8-flash-lite-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 02:36"
+      "generatedAt": "2026-12-26 22:33"
     },
     "SCI_705": {
       "lessonCode": "SCI_705",
@@ -363,24 +363,24 @@
       "title": "الدرس الخامس: خلط الأضواء الملونة",
       "audio": "audio/SCI_G6/SCI_705.mp3",
       "board": "boards/SCI_G6/SCI_705_board.json",
-      "durationSec": 138.6,
-      "sizeKB": 812.9,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationSec": 125.5,
+      "sizeKB": 735.7,
+      "model": "gemini-3.8-flash-lite-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 02:37"
+      "generatedAt": "2026-12-26 22:35"
     },
     "SCI_801": {
       "lessonCode": "SCI_801",
       "subjectId": "SCI_G6",
       "template": "science_lab",
-      "title": "الدرس الأول: الظواهر الطبيعية. الفكرة الرئيسة",
+      "title": "الدرس الأول: الظواهر الطبيعية",
       "audio": "audio/SCI_G6/SCI_801.mp3",
       "board": "boards/SCI_G6/SCI_801_board.json",
-      "durationSec": 124.4,
-      "sizeKB": 729.2,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationSec": 113.1,
+      "sizeKB": 663.3,
+      "model": "gemini-3.8-flash-lite-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 02:38"
+      "generatedAt": "2026-12-26 22:36"
     },
     "SCI_802": {
       "lessonCode": "SCI_802",
