@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-26 23:13:08",
+  "updatedAt": "2026-12-26 23:46:14",
   "bitrateKbps": 48,
   "defaultStyle": "High energy, elongated vowels",
   "totalReady": 115,
@@ -607,14 +607,14 @@
       "lessonCode": "HIS_103",
       "subjectId": "HIS_G6",
       "template": "history_story",
-      "title": "الدرس الثالث : السودان في عهد خلفاء محمد علي ( عباس وسعيد ) ١٨٤٨ - ١٨٦٣م (١) عهد الوالي عباس باشا (١٨٤٨ - ١٨٥٤م)",
+      "title": "الدرس الثالث: السودان في عهد خلفاء محمد علي (عباس وسعيد) 1848 - 1863م",
       "audio": "audio/HIS_G6/HIS_103.mp3",
       "board": "boards/HIS_G6/HIS_103_board.json",
-      "durationSec": 112.5,
-      "sizeKB": 659.8,
-      "model": "gemini-3.8-flash-lite-tts",
+      "durationSec": 112.1,
+      "sizeKB": 657.5,
+      "model": "gemini-3.8-flash-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-25 00:14"
+      "generatedAt": "2026-12-26 23:44"
     },
     "HIS_104": {
       "lessonCode": "HIS_104",
@@ -633,14 +633,14 @@
       "lessonCode": "HIS_105",
       "subjectId": "HIS_G6",
       "template": "history_story",
-      "title": "الدرس الخامس : حكمدارية غوردون في السودان (١٨٧٧ - ١٨٧٩م)",
+      "title": "الدرس الخامس: حكمدارية غوردون في السودان (1877 - 1879م)",
       "audio": "audio/HIS_G6/HIS_105.mp3",
       "board": "boards/HIS_G6/HIS_105_board.json",
-      "durationSec": 100.2,
-      "sizeKB": 587.6,
-      "model": "gemini-3.8-flash-lite-tts",
+      "durationSec": 105.2,
+      "sizeKB": 617.2,
+      "model": "gemini-3.1-flash-tts-preview",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-25 00:16"
+      "generatedAt": "2026-12-26 23:45"
     },
     "HIS_201": {
       "lessonCode": "HIS_201",
