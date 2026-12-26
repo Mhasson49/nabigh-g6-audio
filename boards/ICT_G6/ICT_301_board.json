@@ -31,9 +31,7 @@
           }
         ]
       },
-      "highlightNote": "الباوربوينت برنامج تطبيقي لمشاركة الأفكار عبر نصوص وصور وفيديوهات.",
-      "startSec": 0.0,
-      "endSec": 48.5
+      "highlightNote": "الباوربوينت برنامج تطبيقي لمشاركة الأفكار عبر نصوص وصور وفيديوهات."
     },
     {
       "id": "s2",
@@ -44,13 +42,11 @@
         "type": "checklist",
         "items": [
           "تثبيت البرنامج في شريط المهام Taskbar بأيقونة حرف P الحمراء",
-          "اختيار عرض خالي Blank Presentation",
+          "اختيار عرض خالٍ Blank Presentation",
           "استخدام شريط الأوامر ومساحة العمل"
         ]
       },
-      "highlightNote": "تبدأ العمل باختيار Blank Presentation ثم التعامل مع شريط الأوامر.",
-      "startSec": 48.5,
-      "endSec": 75.4
+      "highlightNote": "تبدأ العمل باختيار Blank Presentation ثم التعامل مع شريط الأوامر."
     },
     {
       "id": "s3",
@@ -68,25 +64,21 @@
           {
             "step": "2",
             "title": "القوائم المهمة",
-            "desc": "قائمة Insert للصور، Design للتصميم، وTransitions للحركة"
+            "desc": "قائمة Insert للصور، وDesign للتصميم، وقائمة Transitions للحركة"
           }
         ]
       },
-      "highlightNote": "تقع منطقة الشرائح أقصى اليسار وتضم الشريحة الأولى للعنوان.",
-      "startSec": 75.4,
-      "endSec": 105.5
+      "highlightNote": "تقع منطقة الشرائح أقصى اليسار وتضم الشريحة الأولى للعنوان."
     }
   ],
   "selfCheck": {
     "q": "ما هو الخيار الذي تفتحه عند بدء تصميم عرض جديد في برنامج Power Point؟",
     "options": [
-      "عرض خالي Blank Presentation",
+      "عرض خالٍ Blank Presentation",
       "قائمة الطباعة فقط",
       "حفظ الملف فوراً"
     ],
     "correctIdx": 0,
-    "reason": "عند فتح برنامج Power Point تختار Blank Presentation (عرض خالي) للبدء في تصميم الشريحة الأولى."
-  },
-  "durationSec": 105.5,
-  "timingStatus": "auto_aligned_by_turn_words"
+    "reason": "عند فتح برنامج Power Point تختار Blank Presentation (عرض خالٍ) للبدء في تصميم الشريحة الأولى."
+  }
 }

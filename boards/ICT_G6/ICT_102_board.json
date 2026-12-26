@@ -3,7 +3,7 @@
   "lessonCode": "ICT_102",
   "subjectId": "ICT_G6",
   "template": "ict_capsule",
-  "title": "الدرس الثاني : عناوين الشبكات",
+  "title": "الدرس الثاني: عناوين الشبكات",
   "audioFile": "audio/ICT_G6/ICT_102.mp3",
   "scenes": [
     {
@@ -19,9 +19,7 @@
           "البروتوكول يعني قانون ولغات اتصال خاصة"
         ]
       },
-      "highlightNote": "البروتوكول هو قانون الاتصال في الشبكة مثل IP",
-      "startSec": 0.0,
-      "endSec": 25.6
+      "highlightNote": "البروتوكول هو قانون الاتصال في الشبكة مثل IP"
     },
     {
       "id": "s2",
@@ -48,14 +46,12 @@
           }
         ]
       },
-      "highlightNote": "عنوان الـ IP هو رقم مميز لكل جهاز لإرسال واستقبال البيانات",
-      "startSec": 25.6,
-      "endSec": 43.2
+      "highlightNote": "عنوان الـ IP هو رقم مميز لكل جهاز لإرسال واستقبال البيانات"
     },
     {
       "id": "s3",
       "badge": "3 • أنواع العناوين",
-      "title": "أنواع عناوين IP",
+      "title": "أنواع عناوين الشبكات",
       "reveal": "progressive",
       "visual": {
         "type": "comparison",
@@ -72,9 +68,7 @@
           "بصمة فريدة لتحديد الهوية"
         ]
       },
-      "highlightNote": "العنوان الخاص للشبكة الداخلية والفيزيائي هو البصمة الدائمة للجهاز",
-      "startSec": 43.2,
-      "endSec": 83.1
+      "highlightNote": "العنوان الخاص للشبكة الداخلية والفيزيائي هو البصمة الدائمة للجهاز"
     }
   ],
   "selfCheck": {
@@ -86,7 +80,5 @@
     ],
     "correctIdx": 1,
     "reason": "العنوان الفيزيائي أو MAC Address يمثل عنواناً دائماً وبصمة فريدة لا يمكن تغييرها."
-  },
-  "durationSec": 83.1,
-  "timingStatus": "auto_aligned_by_turn_words"
+  }
 }
