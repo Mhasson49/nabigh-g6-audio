@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-26 22:36:19",
+  "updatedAt": "2026-12-26 23:13:08",
   "bitrateKbps": 48,
   "defaultStyle": "High energy, elongated vowels",
   "totalReady": 115,
@@ -74,14 +74,14 @@
       "lessonCode": "SCI_501",
       "subjectId": "SCI_G6",
       "template": "science_lab",
-      "title": "الدرس الأول التغيرات الفيزيائية نشاط: جرب واستكشف/ جربي واستكشفي",
+      "title": "الدرس الأول: التغيرات الفيزيائية",
       "audio": "audio/SCI_G6/SCI_501.mp3",
       "board": "boards/SCI_G6/SCI_501_board.json",
-      "durationSec": 118.8,
-      "sizeKB": 696.6,
-      "model": "gemini-3.8-flash-tts",
+      "durationSec": 128.4,
+      "sizeKB": 752.9,
+      "model": "gemini-3.1-flash-tts-preview",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 01:57"
+      "generatedAt": "2026-12-26 23:11"
     },
     "SCI_401": {
       "lessonCode": "SCI_401",
@@ -152,14 +152,14 @@
       "lessonCode": "SCI_202",
       "subjectId": "SCI_G6",
       "template": "science_lab",
-      "title": "الدرس الثاني :التكاثر الجنسي في النباتات الزهرية",
+      "title": "الدرس الثاني: التكاثر الجنسي في النباتات الزهرية",
       "audio": "audio/SCI_G6/SCI_202.mp3",
       "board": "boards/SCI_G6/SCI_202_board.json",
-      "durationSec": 228.6,
-      "sizeKB": 1340.1,
+      "durationSec": 223.9,
+      "sizeKB": 1312.5,
       "model": "gemini-3.8-flash-lite-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 02:23"
+      "generatedAt": "2026-12-26 23:07"
     },
     "SCI_203": {
       "lessonCode": "SCI_203",
@@ -168,11 +168,11 @@
       "title": "الدرس الثالث: الإنبات",
       "audio": "audio/SCI_G6/SCI_203.mp3",
       "board": "boards/SCI_G6/SCI_203_board.json",
-      "durationSec": 149.2,
-      "sizeKB": 874.8,
-      "model": "gemini-3.8-flash-lite-tts",
+      "durationSec": 164.4,
+      "sizeKB": 963.7,
+      "model": "gemini-3.1-flash-tts-preview",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 02:24"
+      "generatedAt": "2026-12-26 23:10"
     },
     "SCI_301": {
       "lessonCode": "SCI_301",
@@ -389,11 +389,11 @@
       "title": "الدرس الثاني: أطوار القمر (أوجه القمر)",
       "audio": "audio/SCI_G6/SCI_802.mp3",
       "board": "boards/SCI_G6/SCI_802_board.json",
-      "durationSec": 135.3,
-      "sizeKB": 793.2,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationSec": 120.9,
+      "sizeKB": 709.1,
+      "model": "gemini-2.5-flash-preview-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 02:39"
+      "generatedAt": "2026-12-26 23:13"
     },
     "GEO_101": {
       "lessonCode": "GEO_101",
@@ -867,14 +867,14 @@
       "lessonCode": "ICT_102",
       "subjectId": "ICT_G6",
       "template": "ict_capsule",
-      "title": "الدرس الثاني : عناوين الشبكات",
+      "title": "الدرس الثاني: عناوين الشبكات",
       "audio": "audio/ICT_G6/ICT_102.mp3",
       "board": "boards/ICT_G6/ICT_102_board.json",
-      "durationSec": 83.1,
-      "sizeKB": 487.2,
-      "model": "gemini-2.5-flash-preview-tts",
+      "durationSec": 81.4,
+      "sizeKB": 477.5,
+      "model": "gemini-3.8-flash-lite-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-25 00:48"
+      "generatedAt": "2026-12-26 22:53"
     },
     "ICT_103": {
       "lessonCode": "ICT_103",
@@ -906,14 +906,14 @@
       "lessonCode": "ICT_105",
       "subjectId": "ICT_G6",
       "template": "ict_capsule",
-      "title": "الدرس الخامس : الحوسبة السحابية",
+      "title": "الدرس الخامس: الحوسبة السحابية",
       "audio": "audio/ICT_G6/ICT_105.mp3",
       "board": "boards/ICT_G6/ICT_105_board.json",
-      "durationSec": 80.2,
-      "sizeKB": 470.6,
-      "model": "gemini-2.5-flash-preview-tts",
+      "durationSec": 82.6,
+      "sizeKB": 484.4,
+      "model": "gemini-3.8-flash-lite-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-25 00:50"
+      "generatedAt": "2026-12-26 22:54"
     },
     "ICT_201": {
       "lessonCode": "ICT_201",
@@ -935,11 +935,11 @@
       "title": "الدرس الثاني: أمن المعلومات",
       "audio": "audio/ICT_G6/ICT_202.mp3",
       "board": "boards/ICT_G6/ICT_202_board.json",
-      "durationSec": 87.9,
-      "sizeKB": 515.3,
-      "model": "gemini-2.5-flash-preview-tts",
+      "durationSec": 91.1,
+      "sizeKB": 534.2,
+      "model": "gemini-3.8-flash-lite-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-25 00:52"
+      "generatedAt": "2026-12-26 22:55"
     },
     "ICT_203": {
       "lessonCode": "ICT_203",
@@ -948,11 +948,11 @@
       "title": "الدرس الثالث: كيف نحمي المعلومات",
       "audio": "audio/ICT_G6/ICT_203.mp3",
       "board": "boards/ICT_G6/ICT_203_board.json",
-      "durationSec": 75.7,
-      "sizeKB": 444.3,
-      "model": "gemini-2.5-flash-preview-tts",
+      "durationSec": 81.3,
+      "sizeKB": 476.8,
+      "model": "gemini-3.8-flash-lite-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-25 00:53"
+      "generatedAt": "2026-12-26 22:55"
     },
     "ICT_204": {
       "lessonCode": "ICT_204",
@@ -974,11 +974,11 @@
       "title": "الدرس الأول: ما هو برنامج Power Point؟",
       "audio": "audio/ICT_G6/ICT_301.mp3",
       "board": "boards/ICT_G6/ICT_301_board.json",
-      "durationSec": 105.5,
-      "sizeKB": 619.0,
-      "model": "gemini-3.8-flash-tts",
+      "durationSec": 122.6,
+      "sizeKB": 719.0,
+      "model": "gemini-3.1-flash-tts-preview",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-25 11:03"
+      "generatedAt": "2026-12-26 22:57"
     },
     "ICT_302": {
       "lessonCode": "ICT_302",
@@ -1000,11 +1000,11 @@
       "title": "الدرس الثالث: إضافة الحركات والتأثيرات",
       "audio": "audio/ICT_G6/ICT_303.mp3",
       "board": "boards/ICT_G6/ICT_303_board.json",
-      "durationSec": 75.4,
-      "sizeKB": 442.5,
-      "model": "gemini-3.8-flash-tts",
+      "durationSec": 83.7,
+      "sizeKB": 491.2,
+      "model": "gemini-3.1-flash-tts-preview",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-25 11:09"
+      "generatedAt": "2026-12-26 22:58"
     },
     "ICT_401": {
       "lessonCode": "ICT_401",
@@ -1013,11 +1013,11 @@
       "title": "الدرس الأول: أنواع البرمجيات",
       "audio": "audio/ICT_G6/ICT_401.mp3",
       "board": "boards/ICT_G6/ICT_401_board.json",
-      "durationSec": 96.9,
-      "sizeKB": 568.4,
-      "model": "gemini-3.8-flash-tts",
+      "durationSec": 115.8,
+      "sizeKB": 678.9,
+      "model": "gemini-3.1-flash-tts-preview",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-25 11:09"
+      "generatedAt": "2026-12-26 22:59"
     },
     "ICT_402": {
       "lessonCode": "ICT_402",
@@ -1026,24 +1026,24 @@
       "title": "الدرس الثاني: برمجيات النظم",
       "audio": "audio/ICT_G6/ICT_402.mp3",
       "board": "boards/ICT_G6/ICT_402_board.json",
-      "durationSec": 77.2,
-      "sizeKB": 453.2,
-      "model": "gemini-3.8-flash-tts",
+      "durationSec": 91.4,
+      "sizeKB": 536.3,
+      "model": "gemini-3.1-flash-tts-preview",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-25 11:10"
+      "generatedAt": "2026-12-26 23:00"
     },
     "ICT_403": {
       "lessonCode": "ICT_403",
       "subjectId": "ICT_G6",
       "template": "ict_capsule",
-      "title": "الدرس الثالث : لغات البرمجة",
+      "title": "الدرس الثالث: لغات البرمجة",
       "audio": "audio/ICT_G6/ICT_403.mp3",
       "board": "boards/ICT_G6/ICT_403_board.json",
-      "durationSec": 67.7,
-      "sizeKB": 397.1,
-      "model": "gemini-3.8-flash-tts",
+      "durationSec": 80.9,
+      "sizeKB": 474.4,
+      "model": "gemini-3.1-flash-tts-preview",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-25 11:11"
+      "generatedAt": "2026-12-26 23:01"
     },
     "ICT_404": {
       "lessonCode": "ICT_404",
@@ -1062,14 +1062,14 @@
       "lessonCode": "ICT_405",
       "subjectId": "ICT_G6",
       "template": "ict_capsule",
-      "title": "الدرس الخامس: نموذج لنظام شبكي نظام الإدارة المدرسية ipSchools",
+      "title": "الدرس الخامس: نموذج لنظام شبكي (نظام الإدارة المدرسية ipSchools)",
       "audio": "audio/ICT_G6/ICT_405.mp3",
       "board": "boards/ICT_G6/ICT_405_board.json",
-      "durationSec": 80.4,
-      "sizeKB": 471.9,
-      "model": "gemini-3.8-flash-tts",
+      "durationSec": 88.0,
+      "sizeKB": 515.9,
+      "model": "gemini-3.1-flash-tts-preview",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-25 11:12"
+      "generatedAt": "2026-12-26 23:02"
     },
     "ICT_406": {
       "lessonCode": "ICT_406",
@@ -1104,24 +1104,24 @@
       "title": "الدرس الثاني: الكمبيوتر في المؤسسات الشرطية",
       "audio": "audio/ICT_G6/ICT_502.mp3",
       "board": "boards/ICT_G6/ICT_502_board.json",
-      "durationSec": 63.0,
-      "sizeKB": 369.8,
-      "model": "gemini-3.8-flash-tts",
+      "durationSec": 71.1,
+      "sizeKB": 417.0,
+      "model": "gemini-3.1-flash-tts-preview",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-25 11:14"
+      "generatedAt": "2026-12-26 23:03"
     },
     "ICT_503": {
       "lessonCode": "ICT_503",
       "subjectId": "ICT_G6",
       "template": "ict_capsule",
-      "title": "الدرس الثالث : التحكم في الطرق",
+      "title": "الدرس الثالث: التحكم في الطرق",
       "audio": "audio/ICT_G6/ICT_503.mp3",
       "board": "boards/ICT_G6/ICT_503_board.json",
-      "durationSec": 62.2,
-      "sizeKB": 365.2,
-      "model": "gemini-3.8-flash-lite-tts",
+      "durationSec": 75.2,
+      "sizeKB": 440.9,
+      "model": "gemini-3.1-flash-tts-preview",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-25 11:15"
+      "generatedAt": "2026-12-26 23:04"
     },
     "ARB_101": {
       "lessonCode": "ARB_101",
