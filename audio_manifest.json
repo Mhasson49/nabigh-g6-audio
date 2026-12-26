@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-25 21:31:50",
+  "updatedAt": "2026-12-26 22:11:40",
   "bitrateKbps": 48,
   "defaultStyle": "High energy, elongated vowels",
   "totalReady": 115,
@@ -532,11 +532,11 @@
       "title": "الدرس الثامن: السكان في السودان",
       "audio": "audio/GEO_G6/GEO_308.mp3",
       "board": "boards/GEO_G6/GEO_308_board.json",
-      "durationSec": 184.3,
-      "sizeKB": 1080.8,
+      "durationSec": 181.8,
+      "sizeKB": 1066.2,
       "model": "gemini-3.8-flash-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 22:52"
+      "generatedAt": "2026-12-26 22:05"
     },
     "GEO_309_P1": {
       "lessonCode": "GEO_309_P1",
@@ -545,11 +545,11 @@
       "title": "الدرس التاسع: المرافق الخدمية في السودان (الجزء الأول)",
       "audio": "audio/GEO_G6/GEO_309_P1.mp3",
       "board": "boards/GEO_G6/GEO_309_P1_board.json",
-      "durationSec": 189.9,
-      "sizeKB": 1113.4,
-      "model": "gemini-3.8-flash-lite-tts",
+      "durationSec": 190.4,
+      "sizeKB": 1116.1,
+      "model": "gemini-3.8-flash-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 22:53"
+      "generatedAt": "2026-12-26 22:09"
     },
     "GEO_309_P2": {
       "lessonCode": "GEO_309_P2",
@@ -558,11 +558,11 @@
       "title": "الدرس التاسع: المرافق الخدمية في السودان (الجزء الثاني)",
       "audio": "audio/GEO_G6/GEO_309_P2.mp3",
       "board": "boards/GEO_G6/GEO_309_P2_board.json",
-      "durationSec": 153.9,
-      "sizeKB": 902.3,
-      "model": "gemini-3.8-flash-lite-tts",
+      "durationSec": 144.1,
+      "sizeKB": 845.0,
+      "model": "gemini-3.8-flash-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 22:54"
+      "generatedAt": "2026-12-26 22:11"
     },
     "GEO_310": {
       "lessonCode": "GEO_310",

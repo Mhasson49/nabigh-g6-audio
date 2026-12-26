@@ -38,7 +38,7 @@
       },
       "highlightNote": "الزيادة الطبيعية = عدد المواليد - عدد الوفيات.",
       "startSec": 0.0,
-      "endSec": 44.6
+      "endSec": 44.3
     },
     {
       "id": "s2",
@@ -61,8 +61,8 @@
         ]
       },
       "highlightNote": "توزيع سكان السودان غير متساوٍ؛ يتركزون حول مصادر المياه.",
-      "startSec": 44.6,
-      "endSec": 88.7
+      "startSec": 44.3,
+      "endSec": 88.0
     },
     {
       "id": "s3",
@@ -79,8 +79,8 @@
         ]
       },
       "highlightNote": "الكثافة السكانية = عدد السكان مقسوماً على المساحة.",
-      "startSec": 88.7,
-      "endSec": 131.7
+      "startSec": 88.0,
+      "endSec": 130.7
     },
     {
       "id": "s4",
@@ -108,8 +108,8 @@
         ]
       },
       "highlightNote": "السودان دولة فتية لأن أغلب سكانه من فئتي الأطفال والشباب.",
-      "startSec": 131.7,
-      "endSec": 184.3
+      "startSec": 130.7,
+      "endSec": 181.8
     }
   ],
   "selfCheck": {
@@ -122,6 +122,6 @@
     "correctIdx": 1,
     "reason": "الزيادة الطبيعية هي حاصل طرح عدد الوفيات من عدد المواليد في الدولة."
   },
-  "durationSec": 184.3,
+  "durationSec": 181.8,
   "timingStatus": "auto_aligned_by_turn_words"
 }
