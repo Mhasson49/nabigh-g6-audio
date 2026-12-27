@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-28 00:09:25",
+  "updatedAt": "2026-12-28 00:27:11",
   "bitrateKbps": 48,
   "defaultStyle": "High energy, elongated vowels",
   "totalReady": 115,
@@ -620,14 +620,14 @@
       "lessonCode": "HIS_104",
       "subjectId": "HIS_G6",
       "template": "history_story",
-      "title": "الدرس الرابع : عهد الخديوي إسماعيل في السودان (١٨٦٣ - ١٨٧٩م)",
+      "title": "الدرس الرابع: عهد الخديوي إسماعيل في السودان (1863 - 1879م)",
       "audio": "audio/HIS_G6/HIS_104.mp3",
       "board": "boards/HIS_G6/HIS_104_board.json",
-      "durationSec": 135.1,
-      "sizeKB": 792.2,
-      "model": "gemini-3.8-flash-lite-tts",
+      "durationSec": 129.5,
+      "sizeKB": 759.3,
+      "model": "gemini-3.8-flash-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-25 00:15"
+      "generatedAt": "2026-12-28 00:25"
     },
     "HIS_105": {
       "lessonCode": "HIS_105",
@@ -698,14 +698,14 @@
       "lessonCode": "HIS_204",
       "subjectId": "HIS_G6",
       "template": "history_story",
-      "title": "الدرس الرابع : ضعف الدولة العباسية وسقوطها",
+      "title": "الدرس الرابع: ضعف الدولة العباسية وسقوطها",
       "audio": "audio/HIS_G6/HIS_204.mp3",
       "board": "boards/HIS_G6/HIS_204_board.json",
-      "durationSec": 118.5,
-      "sizeKB": 695.1,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationSec": 121.8,
+      "sizeKB": 714.5,
+      "model": "gemini-3.8-flash-lite-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-25 00:19"
+      "generatedAt": "2026-12-28 00:25"
     },
     "HIS_301": {
       "lessonCode": "HIS_301",
@@ -815,14 +815,14 @@
       "lessonCode": "HIS_502",
       "subjectId": "HIS_G6",
       "template": "history_story",
-      "title": "الدرس الثاني : مقومات الدولة (عناصر تكوينها)",
+      "title": "الدرس الثاني: مقومات الدولة (عناصر تكوينها)",
       "audio": "audio/HIS_G6/HIS_502.mp3",
       "board": "boards/HIS_G6/HIS_502_board.json",
-      "durationSec": 94.1,
-      "sizeKB": 551.8,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationSec": 87.4,
+      "sizeKB": 512.9,
+      "model": "gemini-3.8-flash-lite-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-25 00:30"
+      "generatedAt": "2026-12-28 00:26"
     },
     "HIS_503": {
       "lessonCode": "HIS_503",
@@ -841,14 +841,14 @@
       "lessonCode": "HIS_504",
       "subjectId": "HIS_G6",
       "template": "history_story",
-      "title": "الدرس الرابع : حقوق وواجبات المواطنة المواطن",
+      "title": "الدرس الرابع: حقوق وواجبات المواطنة",
       "audio": "audio/HIS_G6/HIS_504.mp3",
       "board": "boards/HIS_G6/HIS_504_board.json",
-      "durationSec": 101.7,
-      "sizeKB": 596.3,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationSec": 83.6,
+      "sizeKB": 490.3,
+      "model": "gemini-3.8-flash-lite-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-25 00:32"
+      "generatedAt": "2026-12-28 00:27"
     },
     "ICT_101": {
       "lessonCode": "ICT_101",
