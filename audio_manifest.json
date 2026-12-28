@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-28 00:27:11",
+  "updatedAt": "2026-12-28 17:18:18",
   "bitrateKbps": 48,
   "defaultStyle": "High energy, elongated vowels",
-  "totalReady": 115,
+  "totalReady": 118,
   "lessons": {
     "MAT_101": {
       "lessonCode": "MAT_101",
@@ -38,11 +38,11 @@
       "title": "Unit 1: Back to School — Lesson 1",
       "audio": "audio/ENG_G6/ENG_101.mp3",
       "board": "boards/ENG_G6/ENG_101_board.json",
-      "durationSec": 101.6,
-      "sizeKB": 595.8,
+      "durationSec": 110.8,
+      "sizeKB": 649.5,
       "model": "gemini-3.8-flash-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-23 22:12"
+      "generatedAt": "2026-12-28 17:18"
     },
     "ISL_101_P1": {
       "lessonCode": "ISL_101_P1",
@@ -116,11 +116,11 @@
       "title": "الدرس الثالث: الكسوف والخسوف",
       "audio": "audio/SCI_G6/SCI_803.mp3",
       "board": "boards/SCI_G6/SCI_803_board.json",
-      "durationSec": 168.4,
-      "sizeKB": 987.3,
+      "durationSec": 166.6,
+      "sizeKB": 977.0,
       "model": "gemini-3.8-flash-tts",
       "style": "High energy, elongated vowels",
-      "generatedAt": "2026-12-24 02:20"
+      "generatedAt": "2026-12-28 17:17"
     },
     "SCI_102": {
       "lessonCode": "SCI_102",
@@ -1499,6 +1499,45 @@
       "model": "gemini-2.5-flash-preview-tts",
       "style": "High energy, elongated vowels",
       "generatedAt": "2026-12-25 15:32"
+    },
+    "ISL_101_P2": {
+      "lessonCode": "ISL_101_P2",
+      "subjectId": "ISL_G6",
+      "template": "islamic_council",
+      "title": "الدرس الأول (الجزء الثاني): سورة النجم (الآيات 1 - 25)",
+      "audio": "audio/ISL_G6/ISL_101_P2.mp3",
+      "board": "boards/ISL_G6/ISL_101_P2_board.json",
+      "durationSec": 132.0,
+      "sizeKB": 773.9,
+      "model": "gemini-3.8-flash-tts",
+      "style": "High energy, elongated vowels",
+      "generatedAt": "2026-12-28 17:14"
+    },
+    "ISL_102": {
+      "lessonCode": "ISL_102",
+      "subjectId": "ISL_G6",
+      "template": "surah_meaning",
+      "title": "الدرس الثاني: سورة النجم (الآيات 26 - 32)",
+      "audio": "audio/ISL_G6/ISL_102.mp3",
+      "board": "boards/ISL_G6/ISL_102_board.json",
+      "durationSec": 111.0,
+      "sizeKB": 650.6,
+      "model": "gemini-3.8-flash-tts",
+      "style": "High energy, elongated vowels",
+      "generatedAt": "2026-12-28 17:15"
+    },
+    "ISL_104": {
+      "lessonCode": "ISL_104",
+      "subjectId": "ISL_G6",
+      "template": "surah_meaning",
+      "title": "الدرس الرابع: سورة الرحمن للحفظ والفهم",
+      "audio": "audio/ISL_G6/ISL_104.mp3",
+      "board": "boards/ISL_G6/ISL_104_board.json",
+      "durationSec": 137.7,
+      "sizeKB": 807.3,
+      "model": "gemini-3.8-flash-tts",
+      "style": "High energy, elongated vowels",
+      "generatedAt": "2026-12-28 17:16"
     }
   }
 }

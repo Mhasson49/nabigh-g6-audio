@@ -37,7 +37,7 @@
       },
       "highlightNote": "ردّد كل كلمة في الوقفة القصيرة لتثبيت النطق السليم.",
       "startSec": 0.0,
-      "endSec": 20.5
+      "endSec": 22.4
     },
     {
       "id": "s2",
@@ -81,8 +81,8 @@
         ]
       },
       "highlightNote": "تابع السطر المضيء بعينك وأنت تستمع للنطق.",
-      "startSec": 20.5,
-      "endSec": 54.2
+      "startSec": 22.4,
+      "endSec": 59.3
     },
     {
       "id": "s3",
@@ -104,8 +104,8 @@
         ]
       },
       "highlightNote": "تذكّر: at قبل الساعة (at 09:30) و on قبل الأيام (on Sunday).",
-      "startSec": 54.2,
-      "endSec": 80.2
+      "startSec": 59.3,
+      "endSec": 87.7
     },
     {
       "id": "s4",
@@ -127,8 +127,8 @@
         ]
       },
       "highlightNote": "قاعدة Book Map: No article before school subjects.",
-      "startSec": 80.2,
-      "endSec": 101.6
+      "startSec": 87.7,
+      "endSec": 110.8
     }
   ],
   "selfCheck": {
@@ -141,6 +141,6 @@
     "correctIdx": 1,
     "reason": "لا نضع (the) قبل اسم المادة الدراسية Science، ونستخدم (on) قبل يوم الأسبوع Sunday."
   },
-  "durationSec": 101.6,
+  "durationSec": 110.8,
   "timingStatus": "auto_aligned_by_turn_words"
 }
