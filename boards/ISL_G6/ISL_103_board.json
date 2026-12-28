@@ -129,5 +129,15 @@
   },
   "needsAuthenticRecitation": true,
   "durationSec": 176.0,
-  "timingStatus": "auto_aligned_by_turn_words"
+  "timingStatus": "auto_aligned_by_turn_words",
+  "recitation": {
+    "surah": 53,
+    "surahName": "سورة النجم",
+    "fromAyah": 33,
+    "toAyah": 62,
+    "mode": "memorize",
+    "modeLabel": "للحفظ والتفسير",
+    "provider": "everyayah",
+    "defaultReciter": "Husary_64kbps"
+  }
 }

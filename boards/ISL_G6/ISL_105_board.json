@@ -123,5 +123,15 @@
   },
   "needsAuthenticRecitation": true,
   "durationSec": 149.2,
-  "timingStatus": "auto_aligned_by_turn_words"
+  "timingStatus": "auto_aligned_by_turn_words",
+  "recitation": {
+    "surah": 55,
+    "surahName": "سورة الرحمن",
+    "fromAyah": 19,
+    "toAyah": 45,
+    "mode": "memorize",
+    "modeLabel": "للحفظ والفهم",
+    "provider": "everyayah",
+    "defaultReciter": "Husary_64kbps"
+  }
 }

@@ -128,5 +128,15 @@
   },
   "needsAuthenticRecitation": true,
   "durationSec": 160.7,
-  "timingStatus": "auto_aligned_by_turn_words"
+  "timingStatus": "auto_aligned_by_turn_words",
+  "recitation": {
+    "surah": 54,
+    "surahName": "سورة القمر",
+    "fromAyah": 1,
+    "toAyah": 32,
+    "mode": "recitation",
+    "modeLabel": "للتلاوة والفهم",
+    "provider": "everyayah",
+    "defaultReciter": "Husary_64kbps"
+  }
 }

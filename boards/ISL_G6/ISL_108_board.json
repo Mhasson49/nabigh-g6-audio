@@ -113,5 +113,15 @@
   },
   "needsAuthenticRecitation": true,
   "durationSec": 140.0,
-  "timingStatus": "auto_aligned_by_turn_words"
+  "timingStatus": "auto_aligned_by_turn_words",
+  "recitation": {
+    "surah": 56,
+    "surahName": "سورة الواقعة",
+    "fromAyah": 41,
+    "toAyah": 74,
+    "mode": "memorize",
+    "modeLabel": "للحفظ",
+    "provider": "everyayah",
+    "defaultReciter": "Husary_64kbps"
+  }
 }

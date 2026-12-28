@@ -102,5 +102,16 @@
     "reason": "من الدروس المستفادة أن الله يقسم بما يشاء من خلقه، والمخلوق لا ينبغي له أن يقسم إلا بالخالق سبحانه وتعالى."
   },
   "durationSec": 132.0,
-  "timingStatus": "auto_aligned_by_turn_words"
+  "timingStatus": "auto_aligned_by_turn_words",
+  "needsAuthenticRecitation": true,
+  "recitation": {
+    "surah": 53,
+    "surahName": "سورة النجم",
+    "fromAyah": 1,
+    "toAyah": 25,
+    "mode": "memorize",
+    "modeLabel": "للحفظ والتفسير",
+    "provider": "everyayah",
+    "defaultReciter": "Husary_64kbps"
+  }
 }
